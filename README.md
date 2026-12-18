@@ -1,6 +1,8 @@
 # Lanternfall — Duel of the Nine Lanterns
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--card--game-gold)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/whatsOn-code/lanternfall/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/whatsOn-code/lanternfall/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 An original offline card duel for the desktop browser. On the last night of
 the river festival, the Hollow Keeper is snuffing the lanterns one by one.
